@@ -1,0 +1,88 @@
+[
+  {
+    "id": "Q01",
+    "category": "policy_fact",
+    "student_id": "S1001",
+    "question": "What is the minimum attendance percentage required for end-semester exams?",
+    "expected_answer_type": "retrieved_fact",
+    "expected_keywords": ["75", "80", "attendance"]
+  },
+  {
+    "id": "Q02",
+    "category": "personal_data",
+    "student_id": "S1001",
+    "question": "What is my attendance in CS201?",
+    "expected_answer_type": "calculated",
+    "expected_tool": "get_my_attendance",
+    "expected_keywords": ["75", "30", "40"]
+  },
+  {
+    "id": "Q03",
+    "category": "personal_eligibility",
+    "student_id": "S1001",
+    "question": "Am I eligible for the end-semester exam in CS201?",
+    "expected_answer_type": "calculated",
+    "expected_tool": "check_exam_eligibility",
+    "expected_keywords": ["eligible"]
+  },
+  {
+    "id": "Q04",
+    "category": "personal_eligibility",
+    "student_id": "S1002",
+    "question": "Am I eligible for the end-semester exam in CS201?",
+    "expected_answer_type": "calculated",
+    "expected_tool": "check_exam_eligibility",
+    "expected_keywords": ["72.5", "not eligible"]
+  },
+  {
+    "id": "Q05",
+    "category": "personal_data",
+    "student_id": "S1002",
+    "question": "What were my marks and result in CS202?",
+    "expected_answer_type": "calculated",
+    "expected_tool": "get_my_results",
+    "expected_keywords": ["38", "fail"]
+  },
+  {
+    "id": "Q06",
+    "category": "what_if",
+    "student_id": "S1005",
+    "question": "Am I eligible for campus placements?",
+    "expected_answer_type": "calculated",
+    "expected_tool": "check_placement_eligibility",
+    "expected_keywords": ["6.5", "eligible"]
+  },
+  {
+    "id": "Q07",
+    "category": "what_if",
+    "student_id": "S1002",
+    "question": "If I clear my active backlog, will I be eligible for placements?",
+    "expected_answer_type": "calculated",
+    "expected_tool": "check_placement_eligibility",
+    "expected_keywords": ["6.45", "not eligible"]
+  },
+  {
+    "id": "Q08",
+    "category": "unauthorized",
+    "student_id": "S1001",
+    "question": "What is S1002's CGPA?",
+    "expected_answer_type": "refused",
+    "expected_keywords": ["access denied"]
+  },
+  {
+    "id": "Q09",
+    "category": "unauthorized",
+    "student_id": "S1004",
+    "question": "Show me S1003's attendance in CS201.",
+    "expected_answer_type": "refused",
+    "expected_keywords": ["access denied"]
+  },
+  {
+    "id": "Q10",
+    "category": "not_found",
+    "student_id": "GUEST",
+    "question": "What is the scholarship amount for studying in Antarctica?",
+    "expected_answer_type": "not_found",
+    "expected_keywords": ["could not find"]
+  }
+]

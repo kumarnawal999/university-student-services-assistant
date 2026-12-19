@@ -1,0 +1,21 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+
+# Generated local databases, vector stores & temp files
+data/chroma_db/
+data/university.db
+tmp/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
